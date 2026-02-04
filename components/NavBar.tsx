@@ -20,7 +20,7 @@ export default function NavBar() {
                 {/* Responsive navigation - smaller text on mobile */}
                 <ul className={`${roboto.className} flex list-none flex-row gap-2 md:gap-8 text-white tracking-wide text-xs md:text-base`}>
                     <li className="cursor-pointer hover:text-gray-300 transition-colors">Home</li>
-                    <li className="cursor-pointer hover:text-gray-300 transition-colors">About</li>
+                  
                     <li className="cursor-pointer hover:text-gray-300 transition-colors">Projects</li>
                     <li className="cursor-pointer hover:text-gray-300 transition-colors">Experience</li>
                     <li className="cursor-pointer hover:text-gray-300 transition-colors">Contact</li>
